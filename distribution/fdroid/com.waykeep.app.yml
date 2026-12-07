@@ -1,0 +1,27 @@
+Categories:
+  - Sports & Health
+License: GPL-3.0-only
+AuthorName: Akshat Kotpalliwar
+AuthorEmail: akshatkot@gmail.com
+WebSite: https://waykeep.gossorg.in
+SourceCode: https://github.com/IntegerAlex/waykeep
+IssueTracker: https://github.com/IntegerAlex/waykeep/issues
+Changelog: https://github.com/IntegerAlex/waykeep/releases
+
+AutoName: Waykeep
+
+RepoType: git
+Repo: https://github.com/IntegerAlex/waykeep
+
+Builds:
+  - versionName: v1.1.0
+    versionCode: 6891
+    commit: bd7d6b3549e6dd2d5c76ac4a48ff3d9d0080c81d
+    gradle:
+      - reproducible
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+UpdateCheckData: build.gradle|versionCode\s+(\d+)|.|versionName\s+"([^"]+)"
+CurrentVersion: v1.1.0
+CurrentVersionCode: 6891
